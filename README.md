@@ -1,28 +1,41 @@
 # Lucas Alves Oliveira
-Software Developer · Java, Python e SQL
 
-Curso Ciência da Computação na UNA, em Belo Horizonte. Estou no 2º período, com conclusão prevista para dezembro de 2029.
+**Ciência da Computação | Backend, Dados e Automação**
 
-Desenvolvo projetos pessoais e acadêmicos com Java/Spring Boot, Python e React. Tenho trabalhado com APIs REST, persistência de dados, validação e testes automatizados. Busco estágio ou uma oportunidade júnior em desenvolvimento, com foco em backend, dados e automação com código.
+Estudante de Ciência da Computação na UNA, em Belo Horizonte, ingressando no 3º período em 2027 (formação prevista para dezembro de 2029). Construo projetos pessoais e acadêmicos com APIs REST, integração de dados, bancos relacionais e testes automatizados.
 
-## Projetos
+Busco **estágio em desenvolvimento de software, dados ou automação**, especialmente em bancos e fintechs.
 
-- **[API de cadastro de usuários](https://github.com/lucOlivbr/cadastro-usuario)** — API REST em Java 17, Spring Boot, JPA e H2. Trabalhei na validação de entradas, no tratamento de erros e nos testes de integração.
-- **[DataScope](https://github.com/lucOlivbr/DataScope)** — Análise de dados públicos sobre uso da internet no Brasil, Argentina e Chile. Uso Python, pandas, SQL, SQLite e Streamlit para coletar os dados do Banco Mundial, tratá-los e apresentar os resultados.
-- **[Cadastro com Django](https://github.com/lucOlivbr/cadastro-usuarios-django)** — Aplicação em Python/Django e SQLite com formulários, validação e testes.
-- **[Gerenciador de tarefas](https://github.com/lucOlivbr/Projeto-React)** — Aplicação em React e JavaScript com navegação e persistência local. [Abrir demonstração](https://projeto-react-three-fawn.vercel.app/).
-- **[Vet Voice Agent](https://github.com/lucOlivbr/vet-voice-agent)** — Protótipo de agendamento por voz com Python, SQLite e LiveKit Agents.
+## Projetos em destaque
 
-Os READMEs dos projetos trazem as instruções de execução, os testes e os limites de cada implementação.
+| Projeto | Tecnologias | O que demonstra |
+| --- | --- | --- |
+| [API de cadastro de usuários](https://github.com/lucOlivbr/cadastro-usuario) | Java 17, Spring Boot, JPA, H2 | CRUD REST, validação de entradas, tratamento de conflitos e 28 testes documentados. [CI](https://github.com/lucOlivbr/cadastro-usuario/actions/workflows/java-tests.yml) |
+| [DataScope](https://github.com/lucOlivbr/DataScope) | Python, pandas, SQL, SQLite, Streamlit | Pipeline de dados do Banco Mundial, validação de qualidade, análise e dashboard interativo com exportação CSV. [CI](https://github.com/lucOlivbr/DataScope/actions/workflows/python-tests.yml) |
+| [Vet Voice Agent](https://github.com/lucOlivbr/vet-voice-agent) | Python, LiveKit Agents, SQLite | Protótipo de agendamento por voz com persistência e proteção contra reservas duplicadas. Testes do banco sem credenciais. |
 
-## Estudos e oportunidades
+### Outros projetos
 
-Meus focos atuais de estudo são Python e C++. Tenho interesse em engenharia de software para bancos e fintechs e, no futuro, em desenvolvimento quantitativo.
+- [Cadastro com Django](https://github.com/lucOlivbr/cadastro-usuarios-django): formulários, validação, SQLite e testes de comportamento.
+- [Gerenciador de tarefas](https://github.com/lucOlivbr/Projeto-React): React, navegação, armazenamento local e testes de regressão.
 
-Procuro oportunidades em Belo Horizonte ou remotas do Brasil. Estudo à noite e tenho disponibilidade diurna de segunda a sexta. Inglês fluente.
+Cada repositório apresenta como executar o projeto, decisões de implementação e limitações. São projetos de estudo, não serviços em produção.
+
+## Tecnologias
+
+- **Backend:** Java, Spring Boot, Python, Django e APIs REST.
+- **Dados:** SQL, SQLite, pandas e Streamlit.
+- **Frontend:** JavaScript, React, HTML e CSS.
+- **Qualidade:** Git, GitHub Actions, testes automatizados e documentação.
+
+## Contato
+
+Belo Horizonte ou remoto no Brasil · Disponibilidade diurna de segunda a sexta · Inglês fluente.
 
 [LinkedIn](https://www.linkedin.com/in/lucas-alves-oliveira-098237323/)
 
+---
+
 ## English
 
-I'm a Computer Science student at UNA in Belo Horizonte, Brazil, with graduation expected in December 2029. My personal and academic projects use Java/Spring Boot, Python/SQL and React. I'm looking for a software development internship or junior role, especially in backend, data tooling or financial technology. Fluent in English.
+Computer Science student at UNA, Brazil, seeking a software development, data or automation internship. My featured projects demonstrate backend APIs, data integration, validation and automated testing. I'm particularly interested in engineering for financial services and fintechs.

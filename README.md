@@ -2,6 +2,8 @@
 
 **Ciência da Computação | Backend, Dados e Automação**
 
+[**Portfólio web**](https://lucolivbr.github.io/) · [LinkedIn](https://www.linkedin.com/in/lucas-alves-oliveira-098237323/)
+
 Estudante de Ciência da Computação na UNA, em Belo Horizonte, ingressando no 3º período em 2027 (formação prevista para dezembro de 2029). Construo projetos pessoais e acadêmicos com APIs REST, integração de dados, bancos relacionais e testes automatizados.
 
 Busco **estágio em desenvolvimento de software, dados ou automação**, especialmente em bancos e fintechs.

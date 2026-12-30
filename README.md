@@ -6,8 +6,6 @@
 
 Estudante de Ciência da Computação na UNA, em Belo Horizonte, ingressando no 3º período em 2027 (formação prevista para dezembro de 2029). Meus projetos pessoais e acadêmicos exploram agentes de IA, APIs REST, integração de dados, bancos relacionais e testes automatizados.
 
-Busco **estágio em desenvolvimento de software, dados ou automação**, especialmente em bancos e fintechs.
-
 Quero aprofundar o uso de agentes, MCPs e ferramentas de desenvolvimento assistido por IA, como Codex e Claude Code, com revisão de código e testes.
 
 ## Projetos em destaque
@@ -45,4 +43,4 @@ Belo Horizonte ou remoto no Brasil · Disponibilidade diurna de segunda a sexta 
 
 ## English
 
-Computer Science student at UNA, Brazil, seeking a software development, data or automation internship. My featured projects demonstrate a voice-agent prototype, backend APIs, data integration, validation and automated testing. I'm particularly interested in engineering for financial services and fintechs.
+Computer Science student at UNA, Brazil. My featured projects demonstrate a voice-agent prototype, backend APIs, data integration, validation and automated testing. I'm particularly interested in engineering for financial services and fintechs.
